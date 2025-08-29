@@ -49,3 +49,4 @@ This project sets up a CI/CD pipeline using Jenkins, Docker, and Kubernetes to s
 This CI/CD pipeline enhances development efficiency by automating build, test, and deployment stages. Integrating GitHub, Jenkins, SonarQube, Docker, Argo CD, and Kubernetes facilitates faster and more reliable software delivery.
 
 
+# Francis8t-Jenkins_CICD_PIPELINE_WITH_KUBERNETES
